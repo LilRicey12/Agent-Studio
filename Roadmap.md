@@ -3,13 +3,14 @@
 This is a living capability roadmap, not a fixed endpoint or a deadline-driven curriculum. Each milestone has a practical deliverable and a way to verify it. Work on the next capability needed by an active project; split milestones across sessions or revise their order when evidence warrants it.
 
 **Current state:** Documentation foundations only. No APIs, agents or execution harness implemented.
-**Recommended next step:** A01 — secure first model call.
+**Recommended next step:** A00 — AI-native development environment.
 
 Status vocabulary: Not started / In progress / Complete / Paused. Completion requires evidence, linked from a central session log or experiment. All initial milestones are not started.
 
 | ID | Capability | Prerequisites | Status |
 | --- | --- | --- | --- |
-| A01 | Secure model access and cost visibility | None | Not started |
+| A00 | AI-native development environment | None | Not started |
+| A01 | Secure model access and cost visibility | A00 | Not started |
 | A02 | Minimal single-agent harness | A01 | Not started |
 | A03 | Structured outputs and validation | A02 | Not started |
 | A04 | Bounded tool execution | A02, A03 | Not started |
@@ -20,6 +21,18 @@ Status vocabulary: Not started / In progress / Complete / Paused. Completion req
 | A09 | Reliable long-running workflows | A08 | Not started |
 | A10 | Cost, quality and reliability benchmarking | A07, A09 | Not started |
 | A11 | Reuse across a second real application | A06, A09 | Not started |
+
+## A00 — AI-native development environment
+
+- **Goal:** Learn to direct existing AI agents from the development environment before engineering a custom agent harness. Terminal use is the initial preference, not a requirement to avoid other interfaces.
+- **Start:** Explore a terminal-based coding agent in WSL, initially Codex CLI; consider alternatives such as Claude Code and Aider when useful. Consult current official installation, authentication, subscription and billing documentation. Prefer already-included access where available; do not incur unapproved costs.
+- **Experiment 1 — Interactive workflow:** Launch an agent inside a disposable working repository or branch, ask it to inspect the documentation and propose a plan without editing files, then delegate a small approved change. Inspect the diff, run relevant checks and practice reverting the change.
+- **Experiment 2 — Persistent context:** Learn how repository instructions (such as AGENTS.md), context selection and reusable skills influence behavior. Create minimal project-specific instructions after learning the tool's conventions; compare results with and without them.
+- **Experiment 3 — Permissions and isolation:** Understand sandboxing, tool permissions and approval modes. Demonstrate that a scoped reversible action succeeds and an out-of-scope action is blocked or requires approval. Keep secrets and private files outside the agent's accessible workspace where practical; never grant unrestricted access simply for convenience.
+- **Experiment 4 — Programmatic execution:** Investigate non-interactive/headless invocation and structured output where supported. Invoke a small bounded task from the shell, capture its result and exit status, and understand how a script could coordinate it. Respect tool limits and account billing.
+- **Further exploration:** Compare alternative CLI or editor-integrated agents, MCP integrations, hooks, skills, subagents and local model workflows as useful. These are exploration directions, not prerequisites for completing A00.
+- **Success:** Jayden can launch and direct an agent from WSL, supply repository context, control its permitted actions, inspect and verify its work with Git and tests, undo a reversible edit, and run a bounded non-interactive task. Record actual observations and limitations in one central session log; use the experiment template only for meaningful comparisons.
+- **Why first:** Experience existing agent harnesses firsthand so later platform design is grounded in real workflows rather than theoretical abstractions. No paid API access or custom framework is necessary to begin if suitable subscription access is available.
 
 ## A01 — Secure model access and cost visibility
 

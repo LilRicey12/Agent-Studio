@@ -26,6 +26,6 @@ Reversible, scoped actions may be highly autonomous. Irreversible or consequenti
 
 Documentation foundations only. No model access, agent harness, tools or video generation implemented. Initial experimental API budget is approximately CAD 50, separate from the ChatGPT subscription; individual experiments must stay within agreed limits.
 
-Recommended next step: A01 — secure first model call. Choose an initial micro-explainer topic in parallel when useful.
+Recommended next step: A00 — AI-native development environment. Learn to direct existing terminal-based or editor-integrated agents in WSL, inspect their work and control permissions before building a custom harness. A01 introduces direct API access and cost tracking afterward. Choose an initial micro-explainer topic in parallel when useful.
 
 This repository is public. Keep secrets, private inputs and sensitive run data local; inspect changes before committing. The ignore file is a safeguard, not a guarantee.
