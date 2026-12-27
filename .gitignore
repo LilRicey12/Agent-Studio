@@ -1,0 +1,49 @@
+# Secrets and local credentials (never commit real values)
+.env
+.env.*
+!.env.example
+secrets/
+private/
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Python local environments and build/cache files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Runtime state, traces and generated outputs
+runs/
+outputs/
+artifacts/
+cache/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Bulky generated media; deliberately curate safe examples separately
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.blend1
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+*.swp
